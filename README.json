@@ -1365,7 +1365,7 @@
                 "open_issues": 3457,
                 "owner": "github",
                 "repo": "covid19-dashboard",
-                "stars": 1622,
+                "stars": 1621,
                 "topics": [
                   "altair",
                   "analytics",
@@ -1456,7 +1456,7 @@
                 "id": 245619303,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2026-03-24T23:16:50Z",
+                "last_commit": "2026-11-28T15:04:35Z",
                 "open_issues": 34,
                 "owner": "datasets",
                 "repo": "covid-19",
@@ -5416,7 +5416,7 @@
                 "id": 245619303,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2026-03-24T23:16:50Z",
+                "last_commit": "2026-11-28T15:04:35Z",
                 "open_issues": 34,
                 "owner": "datasets",
                 "repo": "covid-19",
@@ -6440,7 +6440,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T13:39:00.827Z",
+    "last_updated": "2026-11-29T13:47:48.990Z",
     "original_repository_info": {
       "archived": false,
       "description": "🦠  Huge collection of useful projects and resources for COVID-19 (2019 novel Coronavirus)",
